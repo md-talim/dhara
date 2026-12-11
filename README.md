@@ -1,4 +1,7 @@
-# dhara
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo/dhara-dark.svg">
+  <img src="assets/logo/dhara.svg" alt="Dhara" width="240">
+</picture>
 
 [![CI](https://github.com/md-talim/dhara/actions/workflows/ci.yml/badge.svg)](https://github.com/md-talim/dhara/actions/workflows/ci.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/md-talim/dhara.svg)](https://pkg.go.dev/github.com/md-talim/dhara)
